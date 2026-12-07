@@ -1,0 +1,283 @@
+player,role,base_price_lakh,cricsheet_name
+Adam Milne,Bowler,200,AF Milne
+Anrich Nortje,Bowler,200,A Nortje
+Avesh Khan,Bowler,200,Avesh Khan
+Ben Stokes,All-rounder,200,BA Stokes
+Bevon Jacobs,Batter,200,NULL
+Dan Lawrence,All-rounder,200,NULL
+Daryl Mitchell,Batter,200,DJ Mitchell
+Deepak Chahar,Bowler,200,DL Chahar
+Fazalhaq Farooqi,Bowler,200,Fazalhaq Farooqi
+Gerald Coetzee,Bowler,200,G Coetzee
+Jake Fraser-McGurk,Batter,200,J Fraser-McGurk
+Mahli Beardman,Bowler,200,NULL
+Matheesha Pathirana,Bowler,200,M Pathirana
+Michael Bracewell,All-rounder,200,MG Bracewell
+Mujeeb Ur Rahman,Bowler,200,Mujeeb Ur Rahman
+Rachin Ravindra,All-rounder,200,R Ravindra
+Shai Hope,Wicketkeeper,200,SD Hope
+Shimron Hetmyer,Batter,200,SO Hetmyer
+Sonny Baker,Bowler,200,NULL
+Spencer Johnson,Bowler,200,SH Johnson
+Tom Curran,All-rounder,200,TK Curran
+Trent Boult,Bowler,200,TA Boult
+Wanindu Hasaranga,All-rounder,200,PWH de Silva
+Wiaan Mulder,All-rounder,200,PWA Mulder
+Will O'Rourke,Bowler,200,W O'Rourke
+Allah Mohammad Ghazanfar,Bowler,150,AM Ghazanfar
+Daniel Sams,All-rounder,150,DR Sams
+David Wiese,All-rounder,150,D Wiese
+Jayden Seales,Bowler,150,NULL
+Keemo Paul,All-rounder,150,KMA Paul
+Richard Gleeson,Bowler,150,RJ Gleeson
+Riley Meredith,Bowler,150,RP Meredith
+Billy Stanlake,Bowler,125,B Stanlake
+Matthew Forde,All-rounder,125,NULL
+Akash Deep,Bowler,100,Akash Deep
+Blair Tickner,Bowler,100,NULL
+Duan Jansen,All-rounder,100,D Jansen
+Dunith Wellalage,All-rounder,100,NULL
+Dushmantha Chameera,Bowler,100,PVD Chameera
+Jaydev Unadkat,Bowler,100,JD Unadkat
+Kusal Mendis,Wicketkeeper,100,BKG Mendis
+Maheesh Theekshana,Bowler,100,M Theekshana
+Matthew Fisher,Bowler,100,NULL
+Mohammad Nabi,All-rounder,100,Mohammad Nabi
+Nathan Smith,All-rounder,100,NULL
+Nikhil Chaudhary,All-rounder,100,NULL
+Ottneil Baartman,Bowler,100,NULL
+Tushar Deshpande,Bowler,100,TU Deshpande
+Umesh Yadav,Bowler,100,UT Yadav
+Zak Foulkes,All-rounder,100,NULL
+Arab Gul,Bowler,75,NULL
+Blessing Muzarabani,Bowler,75,B Muzarabani
+Chris Green,All-rounder,75,CJ Green
+Connor Esterhuizen,Wicketkeeper,75,NULL
+Deepak Hooda,All-rounder,75,DJ Hooda
+Dian Forrester,All-rounder,75,NULL
+Dilshan Madushanka,Bowler,75,D Madushanka
+Eathan Bosch,All-rounder,75,NULL
+James Coles,All-rounder,75,NULL
+Jason Smith,All-rounder,75,NULL
+Karun Nair,Batter,75,KK Nair
+Kuldeep Sen,Bowler,75,KR Sen
+Kwena Maphaka,Bowler,75,KT Maphaka
+Lizaad Williams,Bowler,75,LB Williams
+Matthew Potts,Bowler,75,NULL
+Nqobani Mokoena,All-rounder,75,NULL
+Pathum Nissanka,Batter,75,P Nissanka
+Rahul Tripathi,Wicketkeeper,75,RA Tripathi
+Reece Topley,Bowler,75,RJW Topley
+Roston Chase,All-rounder,75,NULL
+Shamar Joseph,Bowler,75,S Joseph
+Shamar Springer,All-rounder,75,NULL
+Shivam Mavi,Bowler,75,Shivam Mavi
+Sineth Jayawardena,Batter,75,NULL
+Umran Malik,Bowler,75,Umran Malik
+Will Sutherland,All-rounder,75,NULL
+Andries Gous,Wicketkeeper,50,NULL
+Divansh Rawat,Bowler,50,NULL
+Ishant Sharma,Bowler,50,I Sharma
+Jordan Thompson,All-rounder,50,NULL
+Nitish Rana,Batter,50,N Rana
+Paul Walter,Batter,50,NULL
+Abishek Porel,Wicketkeeper,40,Abishek Porel
+Amshi de Silva,All-rounder,40,NULL
+Jakeem Pollard,Bowler,40,NULL
+Mahipal Lomror,Batter,40,MK Lomror
+Aarya Desai,Batter,30,NULL
+Aaryavir Sehwag,Batter,30,NULL
+Abhilash Shetty,Bowler,30,NULL
+Abhinav Manohar,Batter,30,A Manohar
+Abhishek Pathak,Wicketkeeper,30,NULL
+Adarsh Singh,Batter,30,NULL
+Aditya Raval,Wicketkeeper,30,NULL
+Ajay Mandal,Batter,30,NULL
+Ajay Yadav,Bowler,30,NULL
+Aman Bhadoria,All-rounder,30,NULL
+Aman Khan,All-rounder,30,Aman Hakim Khan
+Aman Mokhade,Batter,30,NULL
+Amit Kumar,Bowler,30,NULL
+Aniket Rahal,Bowler,30,NULL
+Anirudh Singh,Batter,30,Anirudh Singh
+Ankit Dabas,All-rounder,30,NULL
+Ankit Kumar,Batter,30,NULL
+Anmol Sharma,Batter,30,NULL
+Anmolpreet Singh,Batter,30,Anmolpreet Singh
+Anshuman Hooda,Bowler,30,NULL
+Arbind Rai,Bowler,30,NULL
+Arjun Azad,All-rounder,30,NULL
+Arjun Rajput,All-rounder,30,NULL
+Aryaman Singh,All-rounder,30,NULL
+Aryan Juyal,Wicketkeeper,30,NULL
+Aryan Pandey,All-rounder,30,NULL
+Ashish Siwach,Wicketkeeper,30,NULL
+Ashwanth Valthapa,All-rounder,30,NULL
+Ashwin Hebbar,Batter,30,NULL
+Atharva Ankolekar,All-rounder,30,NULL
+Atharva Taide,Batter,30,Atharva Taide
+Atif Mushtaq,Bowler,30,NULL
+Atish SR,Wicketkeeper,30,NULL
+Atit Sheth,All-rounder,30,NULL
+Ayush Vartak,All-rounder,30,NULL
+Badal Rawat,Bowler,30,NULL
+Balasubramaniam Sachin,Batter,30,NULL
+Balipaudi Yeswanth,Bowler,30,NULL
+Bipin Saurabh,Wicketkeeper,30,NULL
+Chetan Sakariya,Bowler,30,C Sakariya
+Chiragvir Dhindsa,All-rounder,30,NULL
+Daksh Kamra,All-rounder,30,NULL
+Danish Malewar,Batter,30,DV Malewar
+Deepesh Devendran,All-rounder,30,NULL
+Dev Lakra,All-rounder,30,NULL
+Dheeraj Kumar,Batter,30,NULL
+Dinesh Bana,Wicketkeeper,30,NULL
+Divyansh Joshi,All-rounder,30,NULL
+Eden Apple Tom,All-rounder,30,NULL
+Emanjot Singh Chahal,All-rounder,30,NULL
+Ganesh Suthar,Bowler,30,NULL
+Gideon Peters,Bowler,30,NULL
+Gurdeep Singh Sodhi,Bowler,30,NULL
+Hardik Tamore,Wicketkeeper,30,NULL
+Harsh Raj,Bowler,30,NULL
+Harsh Tanna,Bowler,30,NULL
+Harsh Tyagi,All-rounder,30,NULL
+Harvansh Pangalia,Wicketkeeper,30,NULL
+Harvik Desai,Wicketkeeper,30,NULL
+Himmat Singh,Batter,30,Himmat Singh
+Hrithik Shokeen,All-rounder,30,HR Shokeen
+Irfan ul-Haq,All-rounder,30,NULL
+Irfan Umair,Bowler,30,NULL
+Ishant Bhardwaj,Bowler,30,NULL
+Jassinder Singh,Bowler,30,NULL
+Jay Jain,Batter,30,NULL
+Jhathavedh Subramanyan,Bowler,30,NULL
+Jikku Bright,Bowler,30,NULL
+Jishan Adil,Bowler,30,NULL
+Jitender Pal,All-rounder,30,NULL
+Jitender Rana,Bowler,30,NULL
+JJ Basson,Bowler,30,NULL
+Jonty Sidhu,All-rounder,30,NULL
+Karan Lal,All-rounder,30,NULL
+Karthik B Nair,Bowler,30,NO MATCH (different player from Karun Nair)
+Kartik Chadha,Bowler,30,NULL
+Kartik Siddhu,All-rounder,30,NULL
+Kartik Yadav,All-rounder,30,NULL
+Khairullah Nikmal,Bowler,30,NULL
+Khilan Patel,All-rounder,30,NULL
+KM Asif,Bowler,30,KM Asif
+Kodimela Himateja,Batter,30,NULL
+Krish Bhagat,All-rounder,30,Krish Bhagat
+Kuldip Yadav,Bowler,30,K Yadav
+Kumar Kartikeya,Bowler,30,K Kartikeya
+Kunal Chandela,Wicketkeeper,30,NULL
+Kunal Singh Rathore,Wicketkeeper,30,KS Rathore
+Lalit Yadav,Bowler,30,Lalit Yadav
+Luckyraj Vaghela,All-rounder,30,NULL
+M Hemanth Reddy,All-rounder,30,NULL
+M Nidheesh,Bowler,30,NULL
+Madhav Singh Pathania,All-rounder,30,NULL
+Manan Vohra,Batter,30,M Vohra
+Mangesh Yadav,All-rounder,30,NULL
+Manit Jasrotia,Bowler,30,NULL
+Manvanth Kumar,All-rounder,30,NULL
+Matthew de Villiers,Batter,30,NULL
+Maxwell Swaminathan,All-rounder,30,NULL
+Mayank Markande,Bowler,30,M Markande
+Mayank Rawat,All-rounder,30,Mayank Rawat
+Mayur Patel,Bowler,30,NULL
+Md Kounain Quraishi,All-rounder,30,NULL
+Mohammed Azharuddeen,Wicketkeeper,30,NULL
+Mohammed Izhar,Bowler,30,NULL
+Mohit Rathee,Bowler,30,Mohit Rathee
+Mohit Ulva,All-rounder,30,NULL
+Money Grewal,Bowler,30,NULL
+Mopada Ravikiran,All-rounder,30,NULL
+Musaif Ajaz,Batter,30,NULL
+Nachiket Bhute,All-rounder,30,NULL
+Naman Tiwari,Bowler,30,NULL
+Navpreet Singh,Bowler,30,NULL
+Nehal Wadhera,All-rounder,30,N Wadhera
+Onkar Tarmale,Bowler,30,NULL
+Parth Choudhary,Batter,30,NULL
+Parush Mandal,Bowler,30,NULL
+Pavan Shankar,All-rounder,30,NULL
+Pranav Ragavendra,Bowler,30,NULL
+Prashant Veer,All-rounder,30,PR Veer
+Pratyush Kumar,Bowler,30,NULL
+Praveen Dubey,All-rounder,30,P Dubey
+Pugazhendi Akash,All-rounder,30,NULL
+Pukhraj Mann,Batter,30,NULL
+R Rajkumar,All-rounder,30,NULL
+R S Ambrish,All-rounder,30,NULL
+Rahul Bhutra,Bowler,30,NULL
+Rahul Kumar,Batter,30,NULL
+Rahul Raj Namala,Batter,30,NULL
+Raj Limbani,Bowler,30,NULL
+Rajandeep Singh,All-rounder,30,NULL
+Rakshan Readdi,Bowler,30,NULL
+Ramesh Kumar,Bowler,30,NULL
+Ravi Singh,Wicketkeeper,30,Ravi Singh
+Rishabh Rajput,Bowler,30,NULL
+Ritik Tada,All-rounder,30,NULL
+Rituraj Sharma,Wicketkeeper,30,NULL
+Robin Minz,Wicketkeeper,30,R Minz
+Rohan Bhutra,Bowler,30,NULL
+Rohan Kunnumal,Batter,30,NULL
+Rohan Rana,All-rounder,30,NULL
+Rohit Kumar,All-rounder,30,NULL
+Ruchit Ahir,Wicketkeeper,30,NULL
+S Sooraj Varma,Batter,30,NULL
+Sachin Yadav,Batter,30,NULL
+Safyan Patel,Bowler,30,NULL
+Sahil Bhaskar,Bowler,30,NULL
+Sahil Parakh,Batter,30,SU Parakh
+Sairaj Patil,All-rounder,30,NULL
+Salman Nizar,Batter,30,NULL
+Samant Jakhar,All-rounder,30,NULL
+Sammar Gajjar,All-rounder,30,NULL
+Sanvir Singh,All-rounder,30,Sanvir Singh
+Satvik Deswal,Bowler,30,NULL
+Satyanarayana Raju,Bowler,30,PVSN Raju
+Sayan Ghosh,Bowler,30,NULL
+Sayed Irfan Aftab,Bowler,30,NULL
+SDNV Prasad,Wicketkeeper,30,NULL
+Shahrukh Khan,Batter,30,M Shahrukh Khan
+Shikhar Mohan,Batter,30,NULL
+Shivam Shukla,Bowler,30,NULL
+Shubham Khajuria,Batter,30,NULL
+Shubhang Hegde,All-rounder,30,NULL
+Siddhant Bansal,All-rounder,30,NULL
+Siddharth Joon,Wicketkeeper,30,NULL
+Simarjeet Singh,Bowler,30,Simarjeet Singh
+Sukhdeep Singh Bajwa,All-rounder,30,NULL
+Sumeir Zaveri,Batter,30,NULL
+Sumit Sharma,All-rounder,30,NULL
+Sunil Kumar,Bowler,30,NULL
+Sunny Sandhu,All-rounder,30,NULL
+Swapnil Singh,All-rounder,30,Swapnil Singh
+Tanush Kotian,All-rounder,30,Tanush Kotian
+Tejasvi Dahiya,Wicketkeeper,30,T Dahiya
+Tejpreet Singh,Bowler,30,NULL
+Tom Balkin,Bowler,30,NULL
+Tripuresh Singh,All-rounder,30,NULL
+Tushar Raheja,Wicketkeeper,30,NULL
+Uday Saharan,Batter,30,NULL
+Vanshaj Sharma,All-rounder,30,NULL
+Varun Bisht,All-rounder,30,NULL
+Vidwath Kaverappa,Bowler,30,V Kaverappa
+Vignesh Puthur,Bowler,30,V Puthur
+Vihaan Malhotra,Batter,30,NULL
+Vijay Kumar,Bowler,30,NULL
+Vikalp Tiwari,All-rounder,30,NULL
+Vishal Nishad,Bowler,30,NULL
+Vivek Shelar,Bowler,30,NULL
+Yajas Sharma,Batter,30,NULL
+Yash Bhatia,Batter,30,NULL
+Yash Dabas,All-rounder,30,NULL
+Yash Dalal,Wicketkeeper,30,NULL
+Yash Dhull,Batter,30,YV Dhull
+Yash Kadam,All-rounder,30,NULL
+Yash Rathod,All-rounder,30,NULL
+Yudhvir Singh,All-rounder,30,Yudhvir Singh
+Yuvraj Chaudhary,All-rounder,30,NULL

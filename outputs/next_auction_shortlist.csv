@@ -1,19 +1,13 @@
-pick_order,player,score_last_season,score_two_seasons_ago,batting_impact,bowling_impact,last_price_cr,last_price_year,last_team,last_acquired
-1,A Mhatre,88,94.5,26.2,NULL,NULL,NULL,NULL,NULL
-2,V Suryavanshi,100,97,264.9,NULL,1.10,2025,RR,auction
-3,MR Marsh,88.6,95.2,26.5,NULL,3.40,2025,LSG,auction
-4,Priyansh Arya,97.1,98.8,94.2,NULL,3.80,2025,PBKS,auction
-5,P Simran Singh,94.3,93.9,43.8,NULL,4.00,2025,PBKS,retained
-6,KH Pandya,89.5,94.5,-16.8,504.7,5.75,2025,RCB,auction
-7,M Prasidh Krishna,87.1,99.2,-5.9,486.8,9.50,2025,GT,auction
-8,Noor Ahmad,88.7,100,-25.0,491.4,10.00,2025,CSK,auction
-9,B Kumar,100,92.9,-9.4,1070.0,10.75,2025,RCB,auction
-10,MP Stoinis,86.3,86.1,25.1,45.0,11.00,2025,PBKS,auction
-11,SP Narine,96,89.7,-11.6,671.8,12.00,2025,KKR,retained
-12,Mohammed Siraj,97.6,90.6,-20.0,730.6,12.25,2025,GT,auction
-13,JR Hazlewood,90.3,98.4,-1.7,512.9,12.50,2025,RCB,auction
-14,Abhishek Sharma,99.4,99.4,133.1,-1.0,14.00,2025,SRH,retained
-15,TM Head,90.9,90.3,31.3,28.9,14.00,2025,SRH,retained
-16,Shubman Gill,92,86.7,38.3,NULL,16.50,2025,GT,retained
-17,H Klaasen,85.7,95.8,21.3,NULL,23.00,2025,SRH,retained
-18,SS Iyer,92.6,97.6,41.0,NULL,26.75,2025,PBKS,auction
+pick_order,player,role,base_price_cr,score_last_season,score_two_seasons_ago,two_season_avg,seasons_played,proven,last_ipl_team,last_ipl_season,last_price_cr
+1,Allah Mohammad Ghazanfar,Bowler,1.5000,87.9,NULL,87.9,1,0,MI,2026,4.80
+2,Trent Boult,Bowler,2.0000,73.7,97.6,85.6,2,0,MI,2026,12.50
+3,Kusal Mendis,Wicketkeeper,1.0000,NULL,77.6,77.6,1,0,GT,2025,NULL
+4,Kwena Maphaka,Bowler,0.7500,NULL,77,77,1,0,RR,2025,1.50
+5,Pathum Nissanka,Batter,0.7500,76,NULL,76,1,0,DC,2026,NULL
+6,Deepak Chahar,Bowler,2.0000,64.5,82.7,73.6,2,0,MI,2026,9.25
+7,Akash Deep,Bowler,1.0000,NULL,73.3,73.3,1,0,LSG,2025,8.00
+8,Wanindu Hasaranga,All-rounder,2.0000,NULL,73.2,73.2,1,0,RR,2025,5.25
+9,Ravi Singh,Wicketkeeper,0.3000,72.6,NULL,72.6,1,0,RR,2026,NULL
+10,Jaydev Unadkat,Bowler,1.0000,66.9,78,72.4,2,0,SRH,2026,1.00
+11,Tushar Deshpande,Bowler,1.0000,74.9,66.1,70.5,2,0,RR,2026,6.50
+12,Maheesh Theekshana,Bowler,1.0000,NULL,70.1,70.1,1,0,RR,2025,4.40

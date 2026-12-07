@@ -52,7 +52,19 @@ Every auction buy from 2013 to 2025 is tagged by comparing price with how the pl
 
 ### 4. Shortlist for the IPL 2027 auction (16 Dec 2026)
 
-`outputs/next_auction_shortlist.csv` lists the **18 proven performers** going into 2027 (score 85+ in both 2025 and 2026), cheapest first. When the official auction list is published, keep only the players on it.
+Built from the **official 282-player IPL 2027 auction pool** (`data/raw/auction_2027_pool.csv`), so retained players are left out: a team can only buy from this list.
+
+**Finding:** not one player in the pool passes the "proven" rule (top 25% in both 2025 and 2026). Teams retained every proven performer. So the shortlist ranks the released players by their average score over the last two seasons (70+ only):
+
+| # | Player | Role | Base price | Released by | 2-season avg score |
+|---|---|---|---|---|---|
+| 1 | Allah Mohammad Ghazanfar | Bowler | ₹1.5 cr | MI | 87.9 (2026 only) |
+| 2 | Trent Boult | Bowler | ₹2 cr | MI | 85.6 |
+| 3 | Kusal Mendis | Wicketkeeper | ₹1 cr | GT | 77.6 (2025 only) |
+| 4 | Kwena Maphaka | Bowler | ₹0.75 cr | RR | 77.0 (2025 only) |
+| 5 | Pathum Nissanka | Batter | ₹0.75 cr | DC | 76.0 (2026 only) |
+
+Full list (12 players): `outputs/next_auction_shortlist.csv`. Pool names linked to ball-by-ball names: `outputs/auction_2027_pool_scored.csv`.
 
 ---
 
@@ -91,7 +103,8 @@ cd IPL-MoneyBall
 | `sql/05_auction_value.sql` | Steal / Fair / Overpaid board |
 | `sql/06_predictions.sql` | The prediction rule, choosing the cut-off on 2009–2022 data, and the confusion matrix |
 | `sql/07_backtest.sql` | Moneyball 10 vs Costliest 10 at every auction |
-| `sql/08_shortlist.sql` | Shortlist for the next auction |
+| `sql/08_auction_2027_pool.sql` | Loads the official IPL 2027 auction pool and links names |
+| `sql/09_shortlist.sql` | Shortlist for the 2027 auction, pool players only |
 | `run_all.sh` | Runs everything and exports the results to `outputs/` |
 
 **SQL used:** JOINs, GROUP BY, CASE, CTEs (`WITH`), views, and window functions (`RANK`, `ROW_NUMBER`, `NTILE`, `PERCENT_RANK`).
@@ -112,11 +125,13 @@ There are no hardcoded numbers. To add a new season:
 | Auction 2023 | [krish19024/IPL-Auction-Dataset](https://github.com/krish19024/IPL-Auction-Dataset) |
 | Auction 2024 | [kumawatmanish05/IplAuction_2024Analysis](https://github.com/kumawatmanish05/IplAuction_2024Analysis) |
 | Auction 2025 (mega auction and retentions) | [souvik1053/IPL-2025-Mega-Auction-Dataset](https://github.com/souvik1053/IPL-2025-Mega-Auction-Dataset) |
+| IPL 2027 auction pool (282 players, base prices) | [khelnow.com shortlist](https://khelnow.com/cricket/ipl-2027-auction-players-shortlisted-202612) |
 
 ## Limitations (honest list)
 
 - **Name matching:** 1,178 of 1,348 auction rows (87%) link to ball-by-ball names, using 4 SQL rules plus 30 hand fixes in `data/raw/name_fixes.csv`. Most unmatched players never played that season.
 - **Players with no IPL history** can't be scored, so debutants are left out of the picks.
 - **Fielding and captaincy** are not scored.
-- **The 2026 auction (Dec 2025) file is not included yet,** so some "last price" values in the shortlist are from 2025.
+- **The 2026 auction (Dec 2025) file is not included yet,** so some "last price" values are from 2025.
+- **The 2027 pool list comes from a news site** (khelnow.com, Dec 2026). Check it against the official IPL list before the auction.
 - **Mini-auctions are small,** so a few of them have fewer than 20 players to choose from.

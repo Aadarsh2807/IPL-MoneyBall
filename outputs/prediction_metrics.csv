@@ -1,0 +1,3 @@
+split,players,true_pos,false_pos,false_neg,true_neg,accuracy,precision_score,recall_score,base_rate,always_no_accuracy
+train (2009-2022),2329,116,95,382,1736,0.795,0.550,0.233,0.214,0.786
+test (2023-2026),808,28,35,138,607,0.786,0.444,0.169,0.205,0.795

@@ -4,7 +4,7 @@
 #                                    MYSQL_USER=me ./run_all.sh
 set -e
 USER_NAME="${MYSQL_USER:-root}"
-MYSQL="mysql -u $USER_NAME ${MYSQL_PWD:+} --local-infile=1"
+MYSQL="mysql -u $USER_NAME ${MYSQL_PWD:+} --local-infile=1 --default-character-set=utf8mb4"
 
 for f in sql/0*.sql; do
   echo "Running $f"

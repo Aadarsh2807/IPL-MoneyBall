@@ -1286,7 +1286,7 @@ year,player,team_code,role,price_cr,price_quartile,impact_score,impact_quartile,
 2025,Krishnan Shrijith,MI,Batter,0.30,4,NULL,NULL,NULL,Fair
 2025,Mohit Rathee,RCB,Bowler,0.30,4,NULL,NULL,NULL,Fair
 2025,Aniket Verma,SRH,Batter,0.30,4,82.4,2,274.7,Fair
-2025,Raj Bawa,MI,All-rounder,0.30,4,NULL,NULL,NULL,Fair
+2025,Raj Bawa,MI,All-rounder,0.30,4,69.7,2,232.3,Fair
 2025,Musheer Khan,PBKS,All-rounder,0.30,4,46.1,3,153.7,Fair
 2025,Manvanth Kumar,DC,All-rounder,0.30,4,NULL,NULL,NULL,Fair
 2025,Suryansh Shedge,PBKS,All-rounder,0.30,4,30.3,4,101,Fair

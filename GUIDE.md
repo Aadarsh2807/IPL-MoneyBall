@@ -38,7 +38,7 @@ The `outputs/` folder already holds the results, so if this step gives trouble y
 
 ### Step 5. Draw the charts with Python (3 min)
 ```
-pip install pandas matplotlib
+pip install -r requirements.txt
 python charts.py
 ```
 You get 3 pictures in `outputs/`:
@@ -48,6 +48,12 @@ You get 3 pictures in `outputs/`:
 | `chart1_money_vs_hits.png` | Smart picks: Rs 117 cr for 9 top performers. Costliest picks: Rs 291 cr for 11. |
 | `chart2_rule_vs_random.png` | The rule is right 44.4% of the time; a random pick 20.5%. |
 | `chart3_2027_shortlist.png` | Top 5 released players for the IPL 2027 auction. |
+
+### Step 6. Open the web page (2 min)
+```
+streamlit run app.py
+```
+Your browser opens the page. To put it online for free: push to GitHub, then go to https://share.streamlit.io, sign in with GitHub, pick this repo and `app.py`, click Deploy. You get a link to put on your resume.
 
 ---
 
@@ -62,6 +68,7 @@ You get 3 pictures in `outputs/`:
 | 1 hour | The rule, precision, confusion matrix | `sql/06_predictions.sql` |
 | 1 hour | Backtest + 2027 shortlist | `sql/07_backtest.sql`, `sql/09_shortlist.sql` |
 | 30 min | The Python charts | `charts.py` (Part D below) |
+| 30 min | The web page | `app.py` (same pandas ideas + `st.` lines that show things) |
 | 30 min | Say Part C out loud 3 times | |
 
 ---
@@ -93,6 +100,8 @@ You get 3 pictures in `outputs/`:
 | `plt.barh(...)` | Same, but bars go sideways (good for long player names). |
 | `plt.title("...")` | Put a title on the chart. |
 | `plt.savefig("file.png")` | Save the chart as a picture. |
+| `st.metric(...)`, `st.dataframe(...)`, `st.bar_chart(...)` | In `app.py`: show a big number, a table, a bar chart on the web page. |
+| `st.selectbox(...)` | A dropdown to pick a player. |
 
 **Why Python and not only SQL?** SQL does all the analysis. Python only reads the
 finished results and draws charts, because SQL can't draw pictures.

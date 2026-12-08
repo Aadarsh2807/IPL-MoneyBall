@@ -130,8 +130,9 @@ INTO TABLE raw_auction_2025
 FIELDS TERMINATED BY ',' OPTIONALLY ENCLOSED BY '"'
 LINES TERMINATED BY '\n'
 IGNORE 1 LINES
-(player, team, role, base, @sold)
-SET sold = TRIM(TRAILING '\r' FROM @sold);
+(@player, team, role, base, @sold)
+SET player = REPLACE(@player, _utf8mb4 0xC2A0, ' '),   -- a few names have a hidden non-breaking space
+    sold   = TRIM(TRAILING '\r' FROM @sold);
 
 -- Quick check: how many rows landed in each table
 SELECT 'deliveries' AS tbl, COUNT(*) AS row_count FROM deliveries

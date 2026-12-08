@@ -17,6 +17,8 @@ Every IPL team gets a fixed purse at the auction. Prices follow fame and bidding
 
 ## Results
 
+**Web page:** `streamlit run app.py` ([screenshot](outputs/web_page.png))
+
 ![Smart picks vs costliest picks](outputs/chart1_money_vs_hits.png)
 
 All numbers below come straight from the SQL in this repo (`outputs/` has the CSVs).
@@ -90,8 +92,9 @@ Comparing within the phase is what makes it fair. 30 off 20 balls is normal at t
 git clone https://github.com/Aadarsh2807/IPL-MoneyBall.git
 cd IPL-MoneyBall
 ./run_all.sh          # runs sql/01 ... sql/09, then writes outputs/*.csv
-pip install pandas matplotlib
+pip install -r requirements.txt
 python charts.py      # draws 3 charts into outputs/*.png
+streamlit run app.py  # opens the web page in your browser
 ```
 
 New to this? Follow **[GUIDE.md](GUIDE.md)**: step-by-step setup, a 1-day learning plan, the Python explained line by line, and interview answers.
@@ -111,6 +114,7 @@ New to this? Follow **[GUIDE.md](GUIDE.md)**: step-by-step setup, a 1-day learni
 | `sql/07_backtest.sql` | Moneyball 10 vs Costliest 10 at every auction |
 | `sql/08_auction_2027_pool.sql` | Loads the official IPL 2027 auction pool and links names |
 | `sql/09_shortlist.sql` | Shortlist for the 2027 auction, pool players only |
+| `app.py` | The web page (Python + pandas + Streamlit): reads outputs/*.csv and shows the results, plus a player lookup |
 | `charts.py` | Simple Python (pandas + matplotlib): reads outputs/*.csv, draws 3 charts |
 | `GUIDE.md` | Step-by-step guide to run and explain the project |
 | `run_all.sh` | Runs everything and exports the results to `outputs/` |

@@ -49,7 +49,7 @@ The `outputs/` folder already holds the results, so if this step gives trouble y
 
 ### Step 5. Draw the charts with Python (3 min)
 ```
-pip install -r requirements.txt
+python -m pip install -r requirements.txt
 python charts.py
 ```
 You get 3 pictures in `outputs/`:
@@ -62,7 +62,7 @@ You get 3 pictures in `outputs/`:
 
 ### Step 6. Open the web page (2 min)
 ```
-streamlit run app.py
+python -m streamlit run app.py
 ```
 Your browser opens the page. To put it online for free: push to GitHub, then go to https://share.streamlit.io, sign in with GitHub, pick this repo and `app.py`, click Deploy. You get a link to put on your resume.
 

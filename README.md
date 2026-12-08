@@ -92,9 +92,9 @@ Comparing within the phase is what makes it fair. 30 off 20 balls is normal at t
 git clone https://github.com/Aadarsh2807/IPL-MoneyBall.git
 cd IPL-MoneyBall
 ./run_all.sh          # runs sql/01 ... sql/09, then writes outputs/*.csv
-pip install -r requirements.txt
+python -m pip install -r requirements.txt
 python charts.py      # draws 3 charts into outputs/*.png
-streamlit run app.py  # opens the web page in your browser
+python -m streamlit run app.py  # opens the web page in your browser
 ```
 
 New to this? Follow **[GUIDE.md](GUIDE.md)**: step-by-step setup, a 1-day learning plan, the Python explained line by line, and interview answers.

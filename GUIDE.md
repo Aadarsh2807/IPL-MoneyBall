@@ -7,7 +7,7 @@ Total time: about 1 hour to run, about 1 day to learn well enough to explain.
 ## Part A: run the project (about 45 minutes, once)
 
 ### Step 1. Install the tools (20 min)
-1. Install **MySQL 8** (Community Server) and **MySQL Workbench**: https://dev.mysql.com/downloads/
+1. Install **MySQL 8 Server** and **MySQL Workbench** (in MySQL Installer pick the Server too, not "Client only"): https://dev.mysql.com/downloads/
 2. Install **Python 3**: https://www.python.org/downloads/ (on Windows, tick "Add Python to PATH")
 3. Install **Git**: https://git-scm.com/downloads
 
@@ -28,11 +28,22 @@ Mac or Linux:
 ```
 ./run_all.sh
 ```
-Windows (one file at a time, in this order, from the IPL-MoneyBall folder):
+Windows (Command Prompt, inside the IPL-MoneyBall folder). First tell Windows where MySQL is
+(change 8.0 to your version if needed; check `C:\Program Files\MySQL\`):
+```
+set PATH=%PATH%;C:\Program Files\MySQL\MySQL Server 8.0\bin
+```
+Then run these 9 lines one at a time (type your root password each time):
 ```
 mysql -u root -p --local-infile=1 < sql/01_load.sql
 mysql -u root -p --local-infile=1 < sql/02_clean.sql
-... up to sql/09_shortlist.sql
+mysql -u root -p --local-infile=1 < sql/03_impact.sql
+mysql -u root -p --local-infile=1 < sql/04_player_map.sql
+mysql -u root -p --local-infile=1 < sql/05_auction_value.sql
+mysql -u root -p --local-infile=1 < sql/06_predictions.sql
+mysql -u root -p --local-infile=1 < sql/07_backtest.sql
+mysql -u root -p --local-infile=1 < sql/08_auction_2027_pool.sql
+mysql -u root -p --local-infile=1 < sql/09_shortlist.sql
 ```
 The `outputs/` folder already holds the results, so if this step gives trouble you can still do Step 5.
 
